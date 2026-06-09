@@ -1,0 +1,6 @@
+Day 1:
+-- Generate prices → Publish to Kafka
+That's it. So what does it need?
+
+Dependency 1 — spring-boot-starter-web
+Why? Every Spring Boot app needs this as base. It starts the embedded Tomcat server and gives us REST capabilities.
