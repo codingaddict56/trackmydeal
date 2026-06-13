@@ -12,9 +12,9 @@
     </parent>
 
     <groupId>com.pricewatch</groupId>
-    <artifactId>trackmydeal</artifactId>
+    <artifactId>price-ingester</artifactId>
     <version>1.0.0</version>
-    <name>trackmydeal</name>
+    <name>price-ingester</name>
 
     <properties>
         <java.version>17</java.version>
@@ -57,5 +57,20 @@
             <artifactId>jackson-databind</artifactId>
         </dependency>
     </dependencies>
-
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+                <configuration>
+                    <excludes>
+                        <exclude>
+                            <groupId>org.projectlombok</groupId>
+                            <artifactId>lombok</artifactId>
+                        </exclude>
+                    </excludes>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
 </project>
